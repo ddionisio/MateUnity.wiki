@@ -1,4 +1,3 @@
-# Useful Plugins
 These are plugins that greatly help in production, and compliments the Mate Unity.
 
 ## Logic
